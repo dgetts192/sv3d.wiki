@@ -1,6 +1,6 @@
 # sv3d wiki
 
-# Premise
+## Premise
 
 * FPS RPG crew based space exploration/combat.
 * Procedural generated, “run-based” space rogue-like (not specifically - “rogue-like” implies that there is a single set goal or end-game boss that must be defeated as in the original Rogue game, which may not necessarily be the case).
